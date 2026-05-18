@@ -1,0 +1,17 @@
+title: BINO Legal
+description: Legal documents for the BINO Bible study app
+theme: jekyll-theme-minimal
+show_downloads: false
+google_analytics: ""
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+include:
+  - privacy-policy.md
+  - terms-of-service.md
+  - subscription-disclosure.md
+  - README.md
